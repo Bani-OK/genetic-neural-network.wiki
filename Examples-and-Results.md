@@ -8,7 +8,7 @@
 ![](https://github.com/Bani-OK/genetic-neural-network/blob/main/videos/first_good_try.gif)
 ### "Нюанси"
 ![](https://github.com/Bani-OK/genetic-neural-network/blob/main/videos/dig_dig.gif)
-### Ніби і розумний
+### Слідкування за одним
 ![](https://github.com/Bani-OK/genetic-neural-network/blob/main/videos/view.gif)
 ### перше арсенія
 ![](https://github.com/Bani-OK/genetic-neural-network/blob/main/videos/big_org.gif)
